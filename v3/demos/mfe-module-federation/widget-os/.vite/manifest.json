@@ -10,12 +10,12 @@
     "dynamicImports": [
       "../../../../packages/react-docs/virtual:mf-localSharedImportMap:__mfe_internal__widget_os",
       "../../../../packages/react-docs/virtual:mf-exposes:__mfe_internal__widget_os__remoteEntry_js",
-      "__virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js-DMSVeX_O.js",
-      "__virtual_mf___mfe_internal__widget_os__loadShare__react_mf_2_dom__loadShare__.js-DJ2CLpsv.js"
+      "__virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js-B6VULDDd.js",
+      "__virtual_mf___mfe_internal__widget_os__loadShare__react_mf_2_dom__loadShare__.js-D1ydQckX.js"
     ]
   },
   "../../../../packages/react-docs/virtual:mf-exposes:__mfe_internal__widget_os__remoteEntry_js": {
-    "file": "assets/virtualExposes-DrvDdRYp.js",
+    "file": "assets/virtualExposes-D_WzWUFd.js",
     "name": "virtualExposes",
     "src": "../../../../packages/react-docs/virtual:mf-exposes:__mfe_internal__widget_os__remoteEntry_js",
     "isDynamicEntry": true,
@@ -27,7 +27,7 @@
     ]
   },
   "../../../../packages/react-docs/virtual:mf-localSharedImportMap:__mfe_internal__widget_os": {
-    "file": "assets/_virtual_mf-localSharedImportMap___mfe_internal__widget_os-DwYNTc89.js",
+    "file": "assets/_virtual_mf-localSharedImportMap___mfe_internal__widget_os-CP0Ph1A8.js",
     "name": "_virtual_mf-localSharedImportMap___mfe_internal__widget_os",
     "src": "../../../../packages/react-docs/virtual:mf-localSharedImportMap:__mfe_internal__widget_os",
     "isDynamicEntry": true,
@@ -36,8 +36,8 @@
       "../../../../packages/react-docs/virtual:mf-REMOTE_ENTRY_ID:__mfe_internal__widget_os__remoteEntry_js"
     ],
     "dynamicImports": [
-      "__virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js-DMSVeX_O.js",
-      "__virtual_mf___mfe_internal__widget_os__loadShare__react_mf_2_dom__loadShare__.js-DJ2CLpsv.js",
+      "__virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js-B6VULDDd.js",
+      "__virtual_mf___mfe_internal__widget_os__loadShare__react_mf_2_dom__loadShare__.js-D1ydQckX.js",
       "__virtual_mf___mfe_internal__widget_os__loadShare__react_mf_1_jsx_mf_2_runtime__loadShare__.js-DJVUU5ri.js"
     ]
   },
@@ -52,15 +52,15 @@
       "../../../../packages/react-docs/virtual:mf-REMOTE_ENTRY_ID:__mfe_internal__widget_os__remoteEntry_js"
     ]
   },
-  "___virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js_commonjs-proxy-CUxbQ29s.js": {
-    "file": "assets/__virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js_commonjs-proxy-CUxbQ29s.js",
+  "___virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js_commonjs-proxy-DkyfFQ4V.js": {
+    "file": "assets/__virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js_commonjs-proxy-DkyfFQ4V.js",
     "name": "__virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js_commonjs-proxy",
     "imports": [
-      "__virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js-DMSVeX_O.js"
+      "__virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js-B6VULDDd.js"
     ]
   },
-  "__virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js-DMSVeX_O.js": {
-    "file": "assets/_virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js-DMSVeX_O.js",
+  "__virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js-B6VULDDd.js": {
+    "file": "assets/_virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js-B6VULDDd.js",
     "name": "_virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js",
     "isDynamicEntry": true,
     "imports": [
@@ -72,13 +72,13 @@
     "name": "_virtual_mf___mfe_internal__widget_os__loadShare__react_mf_1_jsx_mf_2_runtime__loadShare__.js",
     "isDynamicEntry": true
   },
-  "__virtual_mf___mfe_internal__widget_os__loadShare__react_mf_2_dom__loadShare__.js-DJ2CLpsv.js": {
-    "file": "assets/_virtual_mf___mfe_internal__widget_os__loadShare__react_mf_2_dom__loadShare__.js-DJ2CLpsv.js",
+  "__virtual_mf___mfe_internal__widget_os__loadShare__react_mf_2_dom__loadShare__.js-D1ydQckX.js": {
+    "file": "assets/_virtual_mf___mfe_internal__widget_os__loadShare__react_mf_2_dom__loadShare__.js-D1ydQckX.js",
     "name": "_virtual_mf___mfe_internal__widget_os__loadShare__react_mf_2_dom__loadShare__.js",
     "isDynamicEntry": true,
     "imports": [
       "__virtual_mf___mfe_internal__widget_os__loadShare__react_mf_1_jsx_mf_2_runtime__loadShare__.js-DJVUU5ri.js",
-      "___virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js_commonjs-proxy-CUxbQ29s.js"
+      "___virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js_commonjs-proxy-DkyfFQ4V.js"
     ]
   },
   "_preload-helper-CFZH1Uc1.js": {
@@ -86,7 +86,7 @@
     "name": "preload-helper"
   },
   "index.html": {
-    "file": "assets/index-B2VdH8tJ.js",
+    "file": "assets/index-Dgu8jZXc.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -97,14 +97,14 @@
     ]
   },
   "main.jsx": {
-    "file": "assets/main-CN8fKxPJ.js",
+    "file": "assets/main-Dkn0I-eJ.js",
     "name": "main",
     "src": "main.jsx",
     "isEntry": true,
     "isDynamicEntry": true,
     "imports": [
       "__virtual_mf___mfe_internal__widget_os__loadShare__react_mf_1_jsx_mf_2_runtime__loadShare__.js-DJVUU5ri.js",
-      "__virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js-DMSVeX_O.js"
+      "__virtual_mf___mfe_internal__widget_os__loadShare__react__loadShare__.js-B6VULDDd.js"
     ]
   }
 }
