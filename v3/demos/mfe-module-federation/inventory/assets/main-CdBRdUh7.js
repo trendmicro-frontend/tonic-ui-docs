@@ -9008,10 +9008,10 @@ ColorStyleProvider.displayName = 'ColorStyleProvider';
 var ColorStyleProvider$1 = ColorStyleProvider;
 
 var baseCSS = function baseCSS2(theme) {
-  var _theme$fontFamily$bas, _theme$fontFamily, _theme$fontFamily$mon, _theme$fontFamily2;
-  var baseFonts = (_theme$fontFamily$bas = theme === null || theme === void 0 ? void 0 : (_theme$fontFamily = theme.fontFamily) === null || _theme$fontFamily === void 0 ? void 0 : _theme$fontFamily.base) !== null && _theme$fontFamily$bas !== void 0 ? _theme$fontFamily$bas : "inherit";
-  var monoFonts = (_theme$fontFamily$mon = theme === null || theme === void 0 ? void 0 : (_theme$fontFamily2 = theme.fontFamily) === null || _theme$fontFamily2 === void 0 ? void 0 : _theme$fontFamily2.mono) !== null && _theme$fontFamily$mon !== void 0 ? _theme$fontFamily$mon : "inherit";
-  return /* @__PURE__ */ css("html{box-sizing:border-box;}*,*:before,*:after{box-sizing:inherit;}html{font-family:", baseFonts, ";}pre,code,kbd,samp{font-family:", monoFonts, ";}" + ("" ), "" );
+  var _theme$fontFamily, _theme$fontFamily2;
+  var baseFonts = theme === null || theme === void 0 ? void 0 : (_theme$fontFamily = theme.fontFamily) === null || _theme$fontFamily === void 0 ? void 0 : _theme$fontFamily.base;
+  var monoFonts = theme === null || theme === void 0 ? void 0 : (_theme$fontFamily2 = theme.fontFamily) === null || _theme$fontFamily2 === void 0 ? void 0 : _theme$fontFamily2.mono;
+  return /* @__PURE__ */ css("html{box-sizing:border-box;}*,*:before,*:after{box-sizing:inherit;}", baseFonts && /* @__PURE__ */ css("html{font-family:", baseFonts, ";}" + ("" ), "" ), " ", monoFonts && /* @__PURE__ */ css("pre,code,kbd,samp{font-family:", monoFonts, ";}" + ("" ), "" ), ";" + ("" ), "" );
 };
 var baseCSS$1 = baseCSS;
 
