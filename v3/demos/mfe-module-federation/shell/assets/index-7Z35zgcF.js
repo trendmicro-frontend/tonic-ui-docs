@@ -7721,7 +7721,7 @@ var CircularProgress = /*#__PURE__*/__mf_16(function (inProps, ref) {
   if (variant === 'determinate') {
     circularProgressRootProps['aria-valuemin'] = min;
     circularProgressRootProps['aria-valuemax'] = max;
-    circularProgressRootProps['aria-valuenow'] = value;
+    circularProgressRootProps['aria-valuenow'] = clampedValue;
   }
   return jsx$1(CircularProgressRoot, _objectSpread2$5(_objectSpread2$5(_objectSpread2$5(_objectSpread2$5({
     ref: ref
